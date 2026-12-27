@@ -3,6 +3,7 @@ import { Link } from "react-router";
 import { ArrowRight } from "lucide-react";
 import prodxculatorImage from "figma:asset/4f902cc33d2ecf96a8fb8789e6487f51b394b7f9.png";
 import afrotodsImage from "figma:asset/f8fc589b341bceef9f3d4ecdd7ffff1dbe313315.png";
+import stanbicWorkshop from "../../../assets/stanbic-ibtc-workshop.webp";
 import seplatImage from "figma:asset/950a079cba5a897289a0cf77f52bf17d7211de37.png";
 
 const caseStudies = [
@@ -152,6 +153,16 @@ export function CaseStudiesSection() {
             </Link>
           ))}
         </div>
+        {/* Additional featured engagement — existing cases stay in place */}
+        <Link to="/case-studies/stanbic-ibtc" className="group mt-14 grid md:grid-cols-2 gap-8 items-center border-t border-white/15 pt-12">
+          <img src={stanbicWorkshop} alt="Fabian delivering the Stanbic IBTC Bank workshop" width="1862" height="1318" className="block w-full h-auto rounded-sm" loading="lazy" />
+          <div>
+            <p className="text-sm text-gray-400 uppercase tracking-wider mb-3">Stanbic IBTC Bank · 2025</p>
+            <h3 className="text-2xl lg:text-4xl font-bold text-white mb-4">AI, Content &amp; Culture</h3>
+            <p className="text-gray-300 leading-relaxed mb-6">A corporate workshop exploring AI, digital marketing, cultural intelligence and consumer engagement in financial services.</p>
+            <span className="inline-flex items-center gap-2 text-white font-semibold group-hover:text-blue-400 transition-colors">View Case Study <ArrowRight className="w-5 h-5" aria-hidden="true" /></span>
+          </div>
+        </Link>
       </div>
     </section>
   );
