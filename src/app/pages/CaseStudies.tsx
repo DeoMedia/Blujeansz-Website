@@ -11,6 +11,7 @@ import gtbankImage from "figma:asset/9a37bbefc22c97686a0c29a4eebe35e07692b244.pn
 import covidImage from "figma:asset/735116d3624db5615089c87aa462449bb6152024.png";
 import patternBg from "figma:asset/71ddc76d0944f8bd918d3e8110f5c242374d3e98.png";
 import taranisImage from "figma:asset/29fe49afeadc2f210df2788fc059baf1b0498d1b.png";
+import stanbicWorkshop from "../../assets/stanbic-ibtc-workshop.webp";
 import { ImageWithFallback } from "../components/figma/ImageWithFallback";
 
 const caseStudies = [
@@ -27,6 +28,20 @@ const caseStudies = [
       { label: "Global Launch", value: "Success" },
       { label: "Media Coverage", value: "Major Outlets" },
       { label: "Project Scope", value: "Full Stack" },
+    ],
+  },
+  {
+    id: 11,
+    image: stanbicWorkshop,
+    client: "Stanbic IBTC Bank",
+    title: "AI, Content & Culture",
+    category: "Corporate Workshop · Advisory",
+    location: "Nigeria",
+    description: "A 2025 corporate workshop exploring artificial intelligence, digital marketing, cultural intelligence and consumer engagement in financial services.",
+    link: "/case-studies/stanbic-ibtc",
+    metrics: [
+      { label: "Engagement", value: "Corporate Workshop" },
+      { label: "Sector", value: "Financial Services" },
     ],
   },
   {

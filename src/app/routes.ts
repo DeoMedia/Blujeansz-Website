@@ -15,6 +15,7 @@ import { NGXGroup } from "./pages/case-studies/NGXGroup";
 import { GTBankAirport } from "./pages/case-studies/GTBankAirport";
 import { CovidPrevention } from "./pages/case-studies/CovidPrevention";
 import { GTBankNigeria } from "./pages/case-studies/GTBankNigeria";
+import { StanbicIBTC } from "./pages/case-studies/StanbicIBTC";
 import { TaranisNouvusAfrica } from "./pages/case-studies/TaranisNouvusAfrica";
 import { InsightArticle } from "./pages/insights/InsightArticle";
 import { NotFound } from "./pages/NotFound";
@@ -38,6 +39,7 @@ export const router = createBrowserRouter([
       { path: "services", Component: Services },
       { path: "case-studies", Component: CaseStudies },
       { path: "case-studies/prodculator", Component: Prodculator },
+      { path: "case-studies/stanbic-ibtc", Component: StanbicIBTC },
       { path: "case-studies/the-afrotods", Component: TheAfrotods },
       { path: "case-studies/nollywood-masterclass", Component: NollywoodMasterclass },
       { path: "case-studies/seplat-energy", Component: SeplatEnergy },
